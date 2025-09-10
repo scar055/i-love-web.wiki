@@ -1,0 +1,1 @@
+ik heb vandaag geleerd dat je em beter kan gebruiken dan pixels bij media queries.
