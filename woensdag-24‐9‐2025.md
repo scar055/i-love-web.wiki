@@ -7,6 +7,6 @@ en hoe je een wireframe/wireflow kan maken.
 gebruik voor schetsen highlights als het een button is voorbeeld een schaduw.
 schrijf eerst de content en maak dan de button er omheen.
 als iets belangrijk is maak het iets meer dik gedrukt.
-kleine items kan wel minder detail.
+voor een kubus vier rechte lijnen in een keer
 
 https://github.com/fdnd-task/the-client-website/blob/main/docs/prototyping.md
