@@ -10,7 +10,7 @@ font-family: serif, sans-serif, monospace
   font-style: normal;
   src: url("./font/Parkinsans-VariableFont_wght.ttf");
 }`
-hypens
+hypens zijn specifiekaties hoe worden moeten worde afgebroken zoals text-wrap: pretty
 absolute lenght: cm, mm, px. relative is em, rem, ch, vh (viewport)
 
 hoe gaan we lezen toepassen in de opdracht kijken of er dingen verandedt moeten worden aan verschillende view ports en dan kijken wat ik hiervan kan toepassen.
