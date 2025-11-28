@@ -3,20 +3,20 @@ Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en
 Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🍗 [html](https://github.com/scar055/look-and-feel-corporate-identity/blob/main/index.html) [css](https://github.com/scar055/look-and-feel-corporate-identity/blob/main/styles/form-styling.css) [validator](https://validator.w3.org/)
  
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
-🤓 
+🤓 [figma link](https://www.figma.com/design/lnL31QZgmx8gm0WhUI8fwI/interface-inventory-milledoni?node-id=0-1&p=f&t=lzguAfduP2T6pSdB-0)
 
-Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren. 🍗 
+Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren. 🍗 [css](https://github.com/scar055/look-and-feel-corporate-identity/blob/main/styles/form-styling.css)
  
 Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
-🤓 
+🤓 [wcag audit](https://github.com/scar055/the-client-website/issues/31)
  
-Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 🍗 
+Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 🍗 [html commit](https://github.com/scar055/look-and-feel-corporate-identity/commit/31ff8cc6af07ef3f7a50bbaaee725d6f40272829)
  
-Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🤓 
+Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🤓 [text](https://github.com/scar055/look-and-feel-corporate-identity/blob/8cb296fcd16d02bb9e1c767e72516996afd97595/styles/form-styling.css#L6-L10)
  
-Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. 🍗 
+Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. 🍗 [styleguide](https://github.com/scar055/look-and-feel-styleguide/blob/main/styleguide-milledoni.css)
 
-Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. 🤓 
+Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. 🤓 [color checker](https://webaim.org/resources/contrastchecker/)
  
 Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. 🤓 
  
