@@ -1,6 +1,6 @@
-Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🍗
+Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🍗 [link naar voorbeeld](https://github.com/scar055/look-and-feel-styleguide/pulls?q=is%3Apr+is%3Aclosed)
  
-Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🍗 
+Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🍗 [html](https://github.com/scar055/look-and-feel-corporate-identity/blob/main/index.html) [css](https://github.com/scar055/look-and-feel-corporate-identity/blob/main/styles/form-styling.css) [validator](https://validator.w3.org/)
  
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 🤓 
