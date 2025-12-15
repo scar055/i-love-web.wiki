@@ -62,7 +62,7 @@ dus zorg er voor dat de koppen gelinkt zijn aan de goede dingen.
 
 4.1.2
 
-alle interactieve elementen 
+alle interactieve elementen wil je duidelijk aangeven wat het is voor screenreaders
 
 
 je kan niet automatisch alles laten toetsen maar tegen woordig kan je sommige dingen doen met AI.
