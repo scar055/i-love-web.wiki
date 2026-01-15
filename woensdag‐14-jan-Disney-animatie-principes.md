@@ -8,5 +8,6 @@ cubic brazier
 
 1 animatie principe die ik ga toevoegen
 
+timing
 
 <img width="908" height="2016" alt="image" src="https://github.com/user-attachments/assets/00f1b850-5c6f-4578-af34-40e606c96714" />
