@@ -17,4 +17,4 @@ wat staat er in de node_modules map?
 alle packages die je hebt geïnstalleerd
 
 welke liquid filters heb je al gebruikt?
-nog geen denk ik
+person.name
