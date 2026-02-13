@@ -19,3 +19,5 @@ het meest belangrijke die je moet weten is de for loops en if voor de verschille
 
 er zijn verschillende data opslag mogelijkheden: xml, json, database en een api
 
+hou test data zo dicht mogelijk bij de live variant zodat je de verschillen ziet
+
