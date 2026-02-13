@@ -17,3 +17,5 @@ voor backend en frontend is het altijd belangrijk om te zeggen welke data er in 
 
 het meest belangrijke die je moet weten is de for loops en if voor de verschillende talen want het concept is het zelfde.
 
+er zijn verschillende data opslag mogelijkheden: xml, json, database en een api
+
