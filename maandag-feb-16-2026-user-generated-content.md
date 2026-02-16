@@ -19,3 +19,12 @@ neem een voorbeeld van een get request en response uit je server.js over in je l
 je voegt een nieuwe view toe aan je server.js je render de messages.liguid pagina en geeft de messagesArray mee als messages
 
 neem een voorbeeld van een post request en response uit je server.js over in je learning journal en leg het uit.
+
+`// 3. Luister naar POST requests, ook op /berichten`
+`app.post('/berichten', async function (request, response) {`
+  `// Voeg de inhoud van het tekstveld toe aan de array`
+  `messagesArray.push(request.body.message)`
+  `// En stuur de browser terug naar /berichten, waar die een GET request uitvoert`
+  `// De browser komt hierdoor dus weer “terug” bij 2, waardoor de view opnieuw gerenderd wordt`
+  `response.redirect(303, '/berichten')`
+`})`
