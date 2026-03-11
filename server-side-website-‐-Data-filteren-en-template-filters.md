@@ -27,3 +27,6 @@ lte = less then
 https://fdnd.directus.app/items/person?groupBy[]=fav_tag&aggregate[count]=*
 
 group by geeft niks mee en maak het gelijk aan fav_tag en dan voeg je een nieuwe count toe
+
+
+veel credit aan tjeerd
