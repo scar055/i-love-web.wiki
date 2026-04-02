@@ -1,4 +1,5 @@
-1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🤓 meerdere repos van sprint 7 tot 9
+1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 🤓 
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality
 
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code 🥞 
 https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/package.json
@@ -10,24 +11,28 @@ herstart heb je nodig als server.js is veranderd
 console log staat in de terminal
 
 5. Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken 🤓
+https://chrome.dev/url-parts/?url=https://cats.example.org.au:1234/stripes/fur.html?pattern=tabby#claws
 
 6. Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp 🥞
-routes van sprint 9
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken 🥞
-sprint 9 server.js
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen 🥞
-server.js sprint 9
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is 🥞
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints 🥞
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 11. Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen 🥞
-sprint 9 server.js
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen 🥞
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/views/add-news.liquid
 
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials 🥞
 https://github.com/GijsNagtegaal/connect-your-tribe-team-squad-page/blob/main/views/bioscoop.liquid
@@ -36,11 +41,13 @@ https://github.com/GijsNagtegaal/connect-your-tribe-team-squad-page/blob/main/vi
 https://liquidjs.com/filters/overview.html
 
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter 🤓
+ik weet niet wat voor voorbeeld hier handig is.
 
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view 🥞
 https://github.com/GijsNagtegaal/connect-your-tribe-team-squad-page/blob/main/views/bioscoop.liquid
 
-17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 🤓
+17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 🥞
+https://github.com/scar055/the-web-is-for-everyone-interactive-functionality/blob/main/server.js
 
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises 🥞
 
