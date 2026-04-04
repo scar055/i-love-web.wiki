@@ -11,7 +11,7 @@ heb je syntax highlighting voor liquid code aan staan?
 ja ik heb de shopify liquid extension aan staan
 
 hoe open je de terminal met je keyboard?
-control+`
+control ` en shift
 
 wat staat er in de node_modules map?
 alle packages die je hebt geïnstalleerd
