@@ -10,3 +10,7 @@ ze gebruiken conventional commit messages
 enn goede pull request begint met een template.
 
 link de issue aan in de tekst van de pull request.
+
+delete de branch als het gemerged is
+
+ps: dit wist ik al
