@@ -1,4 +1,4 @@
-evaluatie sprint 9: ik heb veel voorbeelden alleen bij de laatste vragen niet op niet toegepast op mijn project.
+totaal aantal punten 49
 
 25 vragen:
 
