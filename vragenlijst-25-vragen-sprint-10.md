@@ -8,7 +8,9 @@ voorbeeld van client side script dat ik heb aangepast voor mij formulier https:/
 
 2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 🤓
 voorbeeld hoe ik het in de server.js doe
-`app.post("/nieuws-toevoegen", async function (request, response) {
+
+``` 
+app.post("/nieuws-toevoegen", async function (request, response) {
   console.log("werkt 1");
   await fetch(newsURL, {
     method: "POST",
@@ -27,7 +29,9 @@ voorbeeld hoe ik het in de server.js doe
   });
   console.log("werkt 2");
   response.redirect(303, "/nieuws-toevoegen-succes");
-});`
+}); 
+
+```
 
 en bij de client side is het kijken in de console voor fout meldingen en kijken via console log wat er in de variabelen
 
