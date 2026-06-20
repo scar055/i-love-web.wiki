@@ -4,9 +4,31 @@ totaal aantal punten 49
 
 Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 🍦 voorbeeld van client side script dat ik heb aangepast voor mij formulier https://github.com/scar055/proof-of-concept/blob/main/public/js/form.js
 
-Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 🤓 voorbeeld hoe ik het in de server.js doe `app.post("/nieuws-toevoegen", async function (request, response) { console.log("werkt 1"); await fetch(newsURL, { method: "POST", body: JSON.stringify({ description: request.body.description, body: request.body.body, status: request.body.status, titel: request.body.title, author: request.body.author, date: request.body.date, }),
+Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 🤓 voorbeeld hoe ik het in de server.js doe 
 
-headers: { "Content-Type": "application/json;charset=UTF-8", }, }); console.log("werkt 2"); response.redirect(303, "/nieuws-toevoegen-succes"); });`
+``` 
+app.post("/nieuws-toevoegen", async function (request, response) {
+  console.log("werkt 1");
+  await fetch(newsURL, {
+    method: "POST",
+    body: JSON.stringify({
+      description: request.body.description,
+      body: request.body.body,
+      status: request.body.status,
+      titel: request.body.title,
+      author: request.body.author,
+      date: request.body.date,
+    }),
+
+    headers: {
+      "Content-Type": "application/json;charset=UTF-8",
+    },
+  });
+  console.log("werkt 2");
+  response.redirect(303, "/nieuws-toevoegen-succes");
+}); 
+
+```
 
 en bij de client side is het kijken in de console voor fout meldingen en kijken via console log wat er in de variabelen
 
@@ -37,11 +59,13 @@ Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan pass
 
 Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 🤓 niet alles van deze lijst gebruikt maar wel wat https://github.com/scar055/user-experience-enhanced-website/blob/c6ddf7677f379e128628a52a91b9e759e2d76789/views/add-news.liquid#L10-L59
 
-Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 😅 ik denk dat ik deze nog niet heb gebruikt
+Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 😅 ik heb er 1 gebruikt:
+https://github.com/scar055/user-experience-enhanced-website/blob/6ee3e340d74afdd2dfacd21d1cc016fdef45dada/views/add-news.liquid#L51-L57
 
 Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 🍦 niet gebruikt in huidig project maar een samenwerk project wel: https://github.com/scar055/look-and-feel-styleguide
 
-Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅
+Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅 ik denk dat ik het in dit voorbeeld heb:
+https://github.com/scar055/user-experience-enhanced-website/blob/6ee3e340d74afdd2dfacd21d1cc016fdef45dada/views/add-news.liquid#L51-L57
 
 Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 🍦 1e regel van aria dont use aria if you can use a native html element
 
