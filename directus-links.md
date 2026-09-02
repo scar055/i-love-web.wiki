@@ -4,10 +4,10 @@ https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=-
 https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=-name&fields=name&filter[name][_nstarts_with]=k
 
 
-https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=name&fields=name,birthdate&filter[birthdate][_lt]=2000-01-01
+https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=name&fields=name,birthdate&filter[year(birthdate)][_lt]=2000
 
 
-https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=-name&fields=name,birthdate&filter[birthdate][_between]=2000-01-01,2008-12-31
+https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&sort=-name&fields=name,birthdate&filter[year(birthdate)][_between]=2000,2008
 
 https://fdnd.directus.app/items/person/?filter[squads][squad_id][name]=2G&aggregate[count]=name&groupBy=fav_tag
 
